@@ -7,4 +7,4 @@ Chapter 5: Matplotlib & Seaborn
 Chapter 6: Exploratory Data Analysis
 Chapter 7: Course Project
 
-Lets start with the First chapter: Intro to Programming with Python
+Lets start with the First chapter: Introduction to Programming with Python
